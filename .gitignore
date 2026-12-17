@@ -1,0 +1,10 @@
+.build/
+.build-local/
+.tools/
+.superpowers/
+Vendor/
+Dist/
+.DS_Store
+._*
+*.xcuserstate
+xcuserdata/
