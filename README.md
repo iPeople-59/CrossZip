@@ -6,11 +6,11 @@
 
 ## 安装与使用
 
-从本仓库的 **Releases** 下载 `CrossZip-0.1.1-arm64.dmg`，将 CrossZip 拖入「应用程序」。完整步骤见 [安装与使用指南](docs/INSTALL.md)，包含 App 和 Finder 两种用法。
+[直接下载 CrossZip 0.1.1 DMG](https://github.com/iPeople-59/CrossZip/releases/download/v0.1.1/CrossZip-0.1.1-arm64.dmg)，打开后将 CrossZip 拖入「应用程序」。完整步骤见 [安装与使用指南](docs/INSTALL.md)，包含 App 和 Finder 两种用法。
 
-想交给 Agent 安装？复制下面一句，把括号中的内容换成当前 Release 页面的地址，再发给能操作本机的 Agent。
+想交给 Agent 安装？复制下面一句，发给能操作本机的 Agent。
 
-> 到 GitHub：〈CrossZip 的 GitHub Release 链接〉，把 CrossZip 安装到本机。
+> 到 GitHub：https://github.com/iPeople-59/CrossZip/releases/tag/v0.1.1 ，把 CrossZip 安装到本机。
 
 上一版本的 ZIP 已由项目使用者在 Windows 上实测解压成功。测试环境和版本记录见 [引擎与测试状态](docs/ENGINE_STATUS.md)。
 
